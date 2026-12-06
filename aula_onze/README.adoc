@@ -725,12 +725,8 @@ public class Gerente extends FuncionarioMensalista{
 [source,java]
 import java.util.ArrayList;
 import java.util.List;
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
         Departamento ti = new Departamento("Tecnologia da Informacao","TI");
         List<Funcionario> funcionarios = new ArrayList<>();
         Funcionario f1 = new FuncionarioHorista("Bruno","111", "Rua 1",
@@ -1060,12 +1056,8 @@ public class ContaPoupanca extends Conta {
 [source,java]
 import java.util.ArrayList;
 import java.util.List;
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
         Agencia ag1 = new Agencia("1","Agencia um");
         Agencia ag2 = new Agencia("2","Agencia dois");
         Cliente c1 = new Cliente("Lucas Almeida", "123.456.789-01", "Rua 1", "10", "Palmas", "TO");
