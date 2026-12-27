@@ -18,11 +18,265 @@
 image::imagens1/q1.png[]
 
 a) O código gera um erro em tempo de execução (NullPointerException).
+
 b) O código não compila, pois a classe Carro não possui um construtor padrão sem argumentos explícitos. 
+
 c) O atributo modelo receberá uma string vazia automaticamente.
+
 d) O código compila e executa com sucesso, inicialiazndo o modelo como null.
 
 Resposta: b
+
+2) Qual é o principal objetivo de utilizar modificadores de visibilidade private associados aos métodos get e set?
+
+image::imagens1/q2.png[]
+
+a) Transformar o atributo saldo em uma constante imutável que não pode ser alterada.
+
+b) Controlar o acesso direto ao atributo e validar regras de negócio antes de modificar o estado.
+
+c) Aumentar a velocidade de processamento e execução da máquina virtual Java.
+
+d) Permitir que classes de outros pacotes alterem livremente o valor do saldo.
+
+Resposta: b
+
+3) Assinale a alternativa correta sobre a classe Gerador conseguir acessar o atributo t.valor:
+
+image::imagens1/q3.png[]
+
+a) O código compila perfeitamente devido à importação correta da classe Transacao.
+
+b) O código não compila, pois o atributo possui visibilidade de pacote (default) e a classe Gerador está em um pacote diferente.
+ 
+c) Ocorre um erro em tempo de execução do tipo IllegalAccessError.
+
+d) O código compila apenas se a clsse Gerador for uma subclasse de Transacao.
+
+Resposta: b
+
+4) Qual tipo de relacionamento estrutural a classe Carro mantém com a classe Motor?
+
+image::imagens1/q4.png[]
+
+a) Dependência
+
+b) Agregação
+
+c) Composição
+ 
+d) Herança
+
+Resposta: c
+
+5) Considerando que a Universidade é criada externamente e passada como argumento para o construtor de Departamento, qual é o tipo de relacionamento modelado?
+
+image::imagens1/q5.png[]
+
+a) Dependência
+
+b) Agregação
+ 
+c) Composição
+
+d) Associação bidirecional reflexiva
+
+Resposta: b
+
+6) Que tipo de relacionamento a classe ValidadorPedido estabelece com as classes Pedido e Cliente?
+
+image::imagens1/q6.png[]
+
+a) Composição
+
+b) Dependência
+ 
+c) Generalização
+
+d) Agregação
+
+Resposta: b
+
+7) Qual é a principal função da instrução this(nome); encontrada no segundo construtor?
+
+image::imagens1/q7.png[]
+
+a) Fazer referência à variável global da classe super (herança).
+
+b) Chamar o outro construtor da mesma classe que aceita uma String, reaproveitando código de inicialização.
+ 
+c) O código gera um erro de compilação, pois construtores não podem invocar outros construtores.
+
+d) Criar uma nova instância independente do objeto Produto na memória heap.
+
+Resposta: b
+
+8) Sobre a diretiva import static java.lang.Math.max;, assinale a afirmativa correta:
+
+image::imagens1/q8.png[]
+
+a) Importa todos os pacotes e subpacotes contidos dentro da biblioteca padrão java.lang.
+
+b) Permite utilizar o método estático max diretamente sem precisar prefixá-lo com o nome da classe Math.
+ 
+c) o código falha na compilação porque os métodos estáticos não podem ser importados.
+
+d)Torna o método max acessível mesmo que ele possua visibilidade private na classe original.
+
+Resposta: b
+
+9) Se a classe Pedido for excluída do sistema e os objetos ItemPedido associados a ela deixarem de existir e perderem o sentido fora daquele contexto, qual o conceito de modelagem OO aplicado?
+
+image::imagens1/q9.png[]
+
+a) Associação.
+
+b) Dependência.
+
+c) Agregação.
+
+d) Composição.
+
+Resposta: d
+
+10) Se tentarmos acessar diretamente a instrução Funcionario f = new Funcionario(); f.salario = 5000.0; em outra classe, o que acontecerá?
+
+image::imagens1/q10.png[]
+
+a) Erro de compilação, pois o atributo salario possui visbilidade private e não pode ser acessado diretamento de fora da classe.
+ 
+b) Ocorre um erro em tempo de execução.
+
+c) O código compila e altera o salário com sucesso, pois os objetos possuem acesso livre aos seus próprios atributos privados.
+
+d) O atributo é alterado somente se a classe externa estiver no mesmo pacote.
+
+Resposta: a
+
+11) Diferencie corretamente a Associação, a Agregação e a Composição quanto ao grau de acoplamento estrutural:
+
+a) Associação é o mais forte, seguido por Composição e por Agregação no nível mais fraco.
+
+b) Associação é um vínculo genérico, Agregação é um "todo-parte" fraco (independente) e Composição é um "todo-parte" forte (dependente).
+ 
+c) Composição e Agregação são sinônimos exatos utilizados em metodologias de análise diferentes.
+
+d) Todas as 3 formas de relacionamento exigem obrigatoriamente herança múltipla entre as classes envolvidas.
+
+Resposta: b
+
+12) Em linguagens orientadas a objetos, o que ocorre quando definimos múltiplos construtores na mesma classe com diferentes listas de parâmetros?
+
+a) Sobrecarga de construtores
+ 
+b) Sobrescrita de métodos
+
+c) Ocultação de pacotes por escopo restrito
+
+d) Um erro de compilação, pois a classe só pode ter um único método construtor ativo.
+
+Resposta: a
+
+13) Durante a modelagem de classes, por que é uma prática recomendada manter os atributos das classes com visibilidade private e expor o acesso através de métodos públicos (getters e setters)?
+
+a) Para aumentar a velocidade de compilação do código-fonte nas IDEs modernas.
+
+b) Para impedir totalmente que qualquer objeto altere o estado interno sob quaisquer circunstâncias.
+
+c) Para garantir o encapsulamento, permitindo validar regras de negócio e proteger a integridade dos dados.
+ 
+d) Para elimiar a necessidade de utilização de construtores na inicialização das classes.
+
+Resposta: c
+
+14) Na modelagem de um sistema de computador, a classe Computador é composta por instâncias de Processador, PlacaMãe e MemoriaRAM. Se o Computador for descartado, esses componentes internos deixam de ter utilidade e são destruídos junto. Qual é o relacionamento correto?
+
+a) Associação
+
+b) Dependência
+
+c) Composição
+ 
+d) Agregação
+
+Resposta: c
+
+15) Na modelagem UML, o relacionamento de dependência entre duas classes indica que:
+
+a) Uma alteração na especificação de uma classe pode afetar a outra classe que a utiliza temporariamente.
+ 
+b) Uma classe possui uam referência de longo prazo para outra como um atributo estrutural.
+
+c) Uma classe é parte física e inseparável da outra, compartilhando o mesmo ciclo de vida.
+
+d) Uma classe herda todos os atributos protegidos e públicos da outra classe hierarquicamente.
+
+Resposta: a
+
+16) Sobre o funcionamento e as características dos construtores em uma classe, assinale a alternativa correta:
+
+a) O nome do construtor deve ser obrigatoriamente diferente do nome da classe.
+
+b) Uma classe não pode possuir mais do que um construtor sob nenhuma hipótese.
+
+c) O construtor possui um tipo de retorno explícito, obrigatoriamente do tipo void.
+
+d) O construtor é executado automaticamente no momento da instanciação do objeto para inicializar seu estado.
+
+Resposta: d
+
+17) Qual é a principal finalidade da utilização de pacotes (packages) na modelagem e organização de softwares orientados a objetos?
+
+a) Forçar obrigatoriamente a herança múltipla entre classes de diferenes domícios de negócio.
+
+b) Agrupar classes correlacionadas logicamente e evitar conflitos de nomes através de namespaces.
+ 
+c) Melhorar a performance de execução e alocação de memória dinâmica do compilador.
+
+d) Garantir que todas as classes contidas no pacote sejam automaticamente públicas.
+
+Resposta: b
+
+18) Em relação à visibilidade e ao encapsulamento em Orientação a Objetos, qual modificador de acesso garante que um atributo ou método seja visível apenas dentro da própria classe onde foi declarado?
+
+a) private
+ 
+b) protected
+
+c) public
+
+d) default
+
+Resposta: a
+
+19) Dada a modelagem de um sistema de e-commerce, qual das seguintes alternativas define corretamente o conceito de uma classe em comparação com um objeto?
+
+a) A classe é a instância concreta que ocupa espaço em memória durante a execução.
+
+b) O ojeto é a especificação estática e a classe é a representação dinâmica mutável.
+
+c) A classe é o molde abstrato que define os atributos e comportamentos comuns a um grupo de objetos.
+ 
+d) Classes e objetos são sinônimos perfeitos utilizados intercambiavelmente na modelagem orientada a objetos.
+
+Resposta: c
+
+20) Em um sistema de biblioteca, modelamos que uma Biblioteca contém diversos livros, mas se a biblioteca for fechada, os Livros continuam existindo e podem ser doados para outra instituição. Esse tipo de relacionamento estrutural é classificado como:
+
+a) Dependência
+
+b) Agregação
+ 
+c) Composição
+
+d) Herança
+
+Resposta: b
+
+
+
+
+
 
 
 
