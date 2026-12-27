@@ -1,0 +1,17 @@
+//caminho padrão para imagens
+:imagesdir: 
+:figure-caption: Figura
+:doctype: book
+
+//gera apresentacao
+//pode se baixar os arquivos e add no diretório
+:revealjsdir: https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0
+
+//GERAR ARQUIVOS
+//make slides
+//make ebook
+
+== Atividades de Revisão - parte teórica
+
+1) Assinale a alternativa correta sobre a execução e compilação deste código:
+
