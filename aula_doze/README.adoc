@@ -15,7 +15,7 @@
 
 1) Assinale a alternativa correta sobre a execução e compilação deste código:
 
-image::imagens/q1.png[]
+image::imagens1/q1.png[]
 
 a) O código gera um erro em tempo de execução (NullPointerException).
 b) O código não compila, pois a classe Carro não possui um construtor padrão sem argumentos explícitos. 
