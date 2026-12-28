@@ -273,11 +273,404 @@ d) Herança
 
 Resposta: b
 
+21) Qual princípio da Orientação a Objetos é primariamente aplicado ao declarar o atributo saldo como private e expor apenas um método de leitura (getSaldo)?
 
+image::imagens2/q1.png[]
 
+a) Herança
 
+b) Abstração
 
+c) Encapsulamento
+ 
+d) Polimorfismo
 
+Resposta: c
 
+22) O que o método constutor representa nessa classe?
+
+image::imagens2/q2.png[]
+
+a) Um método destrutor que remove o objeto da memória
+
+b) Um método estático que não depende de instâncias
+
+c) Uma interface de sobrescrita de métodos herdados
+
+d) O construtor responsável por inicializar os atributos do objeto
+
+Resposta: d
+
+23) Se fizermos Animal meuAnimal = new Cachorro(); e chamarmos meuAnimal.emitirSom();, qual conceito da POO permite que a versão do método da classe Cachorro seja executada?
+
+image::imagens2/q3.png[]
+
+a) Polimorfismo dinâmico
+ 
+b) Sobrecarga de métodos
+
+c) Composição de objetos
+
+d) Encapsulamento
+
+Resposta: a
+
+24) Existe algum erro de compilação?
+
+image::imagens2/q4.png[]
+
+a) Sim, falta instanciar um objeto da classe para conseguir chamar o método
+
+b) Não há erros; o método estático pode ser chamado diretamente pela classe
+ 
+c) Sim, o modificador public não é permitido em classes utilitárias
+
+d) Sim, o tipo de retorno deveria ser void pois o resultado é impresso
+
+Resposta: b
+
+25) Em relação aos modificadores de acesso na Orientação a Objetos, qual é a principal diferença prática entre private e protected?
+
+a) Membros protected tornam os atributos estáticos automaticamente
+
+b) Membros protected são acessíveis nas subclasses, enquanto private restringe o acesso apenas à própria classe
+ 
+c) Não há diferença funcional; ambos impedem o acesso externo em qualquer cenário
+
+d) Membros private podem ser acessados globalmente, enquanto protected é restrito ao pacote
+
+Resposta: b
+
+26) O que acontecerá ao tentar compilar a classe Moto?
+
+image::imagens2/q5.png[]
+
+a) Ocorrerá um erro de compilação, pois a classe concreta deve implementar todos os métodos abstratos herdados
+ 
+b) A classe Moto se tornará abstrata automaticamente
+
+c) O código compilará sem problemas e o método herdará um comportamento vazio padrão
+
+d) Ocorrerá em erro em tempo de execução apenas se tentarmos instanciar Moto
+
+Resposta: a
+
+27) Qual é a principal finalidade de se utilizar uma Interface em um projeto orientado a objetos?
+
+a) Reutilizar código pronto e atributos comuns entre classes irmãs
+
+b) Criar instâncias diretas de objetos sem a necessidade de escrever uma classe concreta
+
+c) Substituir completamente o uso de encapsulamento e visibilidade de dados
+
+d) Definir um contrato com um conjunto de métodos que as classes implementadoras devem obrigatoriamente fornecer
+
+Resposta: d
+
+28) O que ocorrerá ao executar este código?
+
+image::imagens2/q6.png[]
+
+a) Ocorrerá um erro, pois o prefixo com duplo sublinhado torna o atributo privado e inacessível diretamente
+
+b) O programa imprimirá None por segurança
+
+c) O programa será executado com sucesso
+ 
+d) Ocorrerá um erro de sintaxe na declaração do atributo
+
+Resposta: c
+
+29) O que caracteriza a relação de agregação entre duas classes no contexto da Orientação a Objetos?
+
+a) Um método estático compartilhado entre objetos desconexos
+
+b) Uma relação de especialização onde uma classe herda características de outra
+
+c) Uma relação do tipo tem-um onde a classe parte pode existir independentemente da classe todo
+ 
+d) Uma relação onde a destruição da classe todo acarreta obrigatoriamente a destruição da classe parte
+
+Resposta: c
+
+30) Este código apresenta algum erro? Qual conceito da POO ele demonstra?
+
+image::imagens2/q7.png[]
+
+a) Sim, o código demonstra sobrescrita incorreta de métodos da classe Object
+
+b) Não há erros; o código demonstra sobrecarga de métodos
+ 
+c) Sim, há erro de duplicação de nomes de métodos na mesma classe
+
+d) Sim, métodos públicos não podem retornar tipos numéricos diferentes
+
+Resposta: b
+
+31) Que tipo de relacionamento estrutural entre Carro e Motor este código demonstra?
+
+image::imagens2/q8.png[]
+
+a) Herança
+
+b) Agregação
+ 
+c) Composição
+
+d) Dependência pura
+
+Resposta: b
+
+32) Qual tipo de relacionamento ?
+
+image::imagens2/q9.png[]
+
+a) Herança
+
+b) Interface
+
+c) Agregação
+
+d) Composição
+
+Resposta: d
+
+33) Qual tipo de relacionamento a classe Impressora mantém com a classe Documento?
+
+image::imagens2/q10.png[]
+
+a) Herança
+
+b) Agregação
+
+c) Dependência
+ 
+d) Composição
+
+Resposta: c
+
+34) Qual das seguintes afirmações sobre Interfaces em Java (a partir do Java 8+) está correta?
+
+a) Interfaces podem possuir construtores públicos para inicialização
+
+b) Interfaces podem conter atributos de instância modificáveis (não finais)
+
+c) Interfaces podem conter apenas métodos abstratos
+ 
+d) Uma classe em Java pode herdar múltiplas classes abstratas simultaneamente
+
+Resposta: c
+
+35) O que será impresso no console ao executar o método processar()?
+
+image::imagens2/q11.png[]
+
+a) Uma exceção não tratada que interrompe o programa
+
+b) Erro aritmético seguido por bloco final
+ 
+c) Apenas bloco final
+
+d) Erro aritmético apenas
+
+Resposta: b
+
+36) Qual é a principal diferença conceitual entre exceções Checked (verificadas) e Unchecked (não verificadas) em Java?
+
+a) As exceções Checked ocorrem apenas em tempo de execução, enquanto as Unchecked ocorrem em tempo de compilação.
+
+b) As exceções Checked exigem tratamento obrigatório (try-catch ou throws), enquanto as Unchecked derivam de RuntimeException e são de tratamento opcional.
+ 
+c) As exceções Unchecked são mais graves e causam falha permanente do hardware.
+
+d) Não há diferença; ambos os tipos exigem obrigatoriamente um bloco try-catch.
+
+e) Exceções Checked não podem ser capturadas por blocos catch.
+
+Resposta: b
+
+37) Quais são as principais características estruturais da interface List demonstradas ou implícitas aqui?
+
+a) Não permite elementos duplicados e não mantém ordem.
+
+b) Permite elementos duplicados e mantém a ordem de inserção.
+ 
+c) Ordena automaticamente os elementos em ordem alfabética decrescente.
+
+d) Requer chaves únicas para cada elemento inserido.
+
+e) Elimina duplicatas lançando uma exceção de compilação.
+
+Resposta: b
+
+38) Qual das seguintes implementações da interface Set garante que os elementos fiquem ordenados de acordo com sua ordem natural (ou um Comparator personalizado)?
+
+a) TreeSet
+ 
+b) LinkedHashSet
+
+c) HashMap
+
+d) ArrayList
+
+Resposta: a
+
+39) Após a execução dessas linhas, qual será o valor associado à chave "Matemática" no mapa?
+
+image::imagens2/q12.png[]
+
+a) 90
+
+b) 95
+ 
+c) 185 (soma dos valores)
+
+d) Ocorre um erro de chave duplicada
+
+e) null
+
+Resposta: b
+
+40) Considerando a modelagem orientada a objetos padrão, qual tipo de relação estrutural Pedido demonstra ter com ItemPedido caso os itens façam sentido estrito apenas dentro do contexto do pedido?
+
+a) Herança
+
+b) Composição
+ 
+c) Dependência estática
+
+d) Realização
+
+e) Polimorfismo
+
+Resposta: b
+
+41) Qual é a principal vantagem de programar voltado para interfaces (ex: List<String> lista = new ArrayList<>();) em vez de instanciar diretamente a classe concreta (ArrayList<String> lista = new ArrayList<>();)?
+
+a) O código executa muito mais rápido na máquina virtual Java (JVM).
+
+b) Facilita a troca da implementação por exemplo, mudar de ArrayList para LinkedList com mínimo impacto no restante do código.
+
+c) Impede que qualquer elemento seja removido da lista.
+
+d) Reduz o consumo de memória RAM a zero.
+
+Resposta: b
+
+42) O que ocorre se tentarmos adicionar elementos duplicados em uma coleção do tipo HashSet em Java?
+
+a) O programa lança uma exceção do tipo DuplicateElementException.
+
+b) O elemento duplicado substitui o anterior imediatamente.
+
+c) O elemento duplicado é ignorado e o método add retorna false, sem lançar exceções.
+ 
+d) A coleção duplica o espaço de armazenamento interno.
+
+e) Ocorre um erro de compilação.
+
+Resposta: c
+
+43) Analise a seguinte situação em modelagem de software: Uma classe Pedido possui uma associação com uma classe Cliente. O Cliente existe independentemente do Pedido. Como classificamos essa relação estrutural?
+
+a) Composição
+
+b) Agregação
+ 
+c) Herança
+
+d) Realização
+
+e) Dependência estrita
+
+Resposta: b
+
+44) Em Java, qual é o propósito fundamental de sobrescrever os métodos equals() e hashCode() ao utilizar objetos próprios como chaves em um HashMap ou elementos em um HashSet?
+
+a) Permitir que a classe seja herdada por outras classes.
+
+b) Garantir a correta identificação de igualdade e dispersão em tabelas hash, evitando duplicidades indesejadas e permitindo a recuperação correta dos dados.
+ 
+c) Otimizar a velocidade de execução de loops for-each.
+
+d) Converter os objetos automaticamente para formato JSON.
+
+e) Evitar erros de compilação em métodos abstratos.
+
+Resposta: b
+
+45) Que conceito de OO está sendo aplicado entre a interface Autenticavel e a classe Gerente?
+
+image::imagens2/q13.png[]
+
+a) Herança múltipla de implementação
+
+b) Implementação de contrato (Realização)
+ 
+c) Composição forte
+
+d) Sobrecarga de construtores
+
+e) Encapsulamento de dados
+
+Resposta: b
+
+46) O que acontece quando uma exceção do tipo RuntimeException é lançada em um método Java e nenhum bloco try-catch é utilizado para tratá-la na pilha de chamadas?
+
+a) O compilador impede a execução do programa.
+
+b) A exceção propaga-se pelas chamadas de método até encerrar a thread atual ou o programa com um stack trace.
+ 
+c) A JVM converte automaticamente a exceção em um aviso no console e continua a execução normal.
+
+d) O sistema operacional reinicia a máquina virtual.
+
+e) A exceção é descartada silenciosamente.
+
+Resposta: b
+
+47) Qual estrutura de dados da API de Coleções do Java você escolheria se precisasse garantir que os elementos fossem processados rigorosamente na ordem em que foram inseridos (FIFO - First In, First Out), como em uma fila de atendimento?
+
+a) Stack
+
+b) TreeSet
+
+c) Queue (ex: LinkedList ou PriorityQueue)
+ 
+d) HashMap
+
+e) HashSet
+
+Resposta: c
+
+48) Que conceito de design de código e relacionamento está sendo fortemente aplicado através da passagem da interface ou classe ProcessadorCartao via construtor?
+
+image::imagens2/q14.png[]
+
+a) Associação
+
+b) Injeção de Dependência / Acoplamento Fraco
+ 
+c) Herança hierárquica profunda
+
+d)Sobrecarga estática
+
+e) Composição exclusiva
+
+Resposta: b
+
+49) Deseja-se armazenar códigos postais (CEP) únicos e recuperá-los de forma extremamente rápida, sem a necessidade de ordenação alfabética ou numérica. Qual implementação de coleção em Java é a mais adequada para este cenário?
+
+a) ArrayList
+
+b) LinkedList
+
+c) TreeSet
+
+d) HashSet
+ 
+e) Stack
+
+Resposta: d
 
 
