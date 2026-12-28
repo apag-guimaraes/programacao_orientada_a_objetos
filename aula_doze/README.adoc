@@ -605,7 +605,7 @@ Resposta: b
 
 45) Que conceito de OO está sendo aplicado entre a interface Autenticavel e a classe Gerente?
 
-image::imagens2/q15.png[]
+image::imagens2/q16.png[]
 
 a) Herança múltipla de implementação
 
@@ -649,7 +649,7 @@ Resposta: c
 
 48) Que conceito de design de código e relacionamento está sendo fortemente aplicado através da passagem da interface ou classe ProcessadorCartao via construtor?
 
-image::imagens2/q16.png[]
+image::imagens2/q17.png[]
 
 a) Associação
 
