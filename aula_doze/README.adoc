@@ -491,6 +491,8 @@ Resposta: b
 
 37) Quais são as principais características estruturais da interface List demonstradas ou implícitas aqui?
 
+image::imagens2/q12.png[]
+
 a) Não permite elementos duplicados e não mantém ordem.
 
 b) Permite elementos duplicados e mantém a ordem de inserção.
@@ -517,7 +519,7 @@ Resposta: a
 
 39) Após a execução dessas linhas, qual será o valor associado à chave "Matemática" no mapa?
 
-image::imagens2/q12.png[]
+image::imagens2/q13.png[]
 
 a) 90
 
@@ -601,7 +603,7 @@ Resposta: b
 
 45) Que conceito de OO está sendo aplicado entre a interface Autenticavel e a classe Gerente?
 
-image::imagens2/q13.png[]
+image::imagens2/q14.png[]
 
 a) Herança múltipla de implementação
 
@@ -645,7 +647,7 @@ Resposta: c
 
 48) Que conceito de design de código e relacionamento está sendo fortemente aplicado através da passagem da interface ou classe ProcessadorCartao via construtor?
 
-image::imagens2/q14.png[]
+image::imagens2/q15.png[]
 
 a) Associação
 
