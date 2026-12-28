@@ -535,6 +535,8 @@ Resposta: b
 
 40) Considerando a modelagem orientada a objetos padrão, qual tipo de relação estrutural Pedido demonstra ter com ItemPedido caso os itens façam sentido estrito apenas dentro do contexto do pedido?
 
+image::imagens2/q14.png[]
+
 a) Herança
 
 b) Composição
@@ -603,7 +605,7 @@ Resposta: b
 
 45) Que conceito de OO está sendo aplicado entre a interface Autenticavel e a classe Gerente?
 
-image::imagens2/q14.png[]
+image::imagens2/q15.png[]
 
 a) Herança múltipla de implementação
 
@@ -647,7 +649,7 @@ Resposta: c
 
 48) Que conceito de design de código e relacionamento está sendo fortemente aplicado através da passagem da interface ou classe ProcessadorCartao via construtor?
 
-image::imagens2/q15.png[]
+image::imagens2/q16.png[]
 
 a) Associação
 
