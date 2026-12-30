@@ -1081,6 +1081,160 @@ public class Main {
     }
 }
 
+= Exemplo Academia (envolvendo o uso de interface, herança, classes abstratas e polimorfismo)
+
+- Fidelizavel.java
+[source,java]
+public interface Fidelizavel {
+    double calcularDesconto();
+}
+
+- Unidade.java
+[source,java]
+public class Unidade {
+    private String bairro;
+    public Unidade(String bairro) {
+        this.bairro = bairro;
+    }
+    public String getBairro() {
+        return bairro;
+    }
+}
+
+- Matricula.java
+[source,java]
+public abstract class Matricula {
+    protected String codigo;
+    protected String nomeAluno;
+    protected double mensalidadeBase;
+    protected Unidade unidade;
+    public Matricula(String codigo, String nomeAluno, double mensalidadeBase, Unidade unidade) {
+        this.codigo = codigo;
+        this.nomeAluno = nomeAluno;
+        this.mensalidadeBase = mensalidadeBase;
+        this.unidade = unidade;
+    }
+    public abstract double calcularMensalidadeTotal();
+    public String getResumo() {
+        return String.format("%s - %s - %s - Mensalidade base: R$ %.2f",
+                codigo, nomeAluno, unidade.getBairro(), mensalidadeBase);
+    }
+}
+
+- PlanoBasico.java
+[source,java]
+public class PlanoBasico extends Matricula {
+    public PlanoBasico(String codigo, String nomeAluno, double mensalidadeBase, Unidade unidade) {
+        super(codigo, nomeAluno, mensalidadeBase, unidade);
+    }
+    @Override
+    public double calcularMensalidadeTotal() {
+        return mensalidadeBase;
+    }
+}
+
+- PlanoPremium.java
+[source,java]
+public class PlanoPremium extends Matricula implements Fidelizavel {
+    private int aulasExtras;
+    public PlanoPremium(String codigo, String nomeAluno, double mensalidadeBase, Unidade unidade, int aulasExtras) {
+        super(codigo, nomeAluno, mensalidadeBase, unidade);
+        this.aulasExtras = aulasExtras;
+    }
+    @Override
+    public double calcularMensalidadeTotal() {
+        return mensalidadeBase + aulasExtras * 30;
+    }
+    @Override
+    public double calcularDesconto() {
+        return calcularMensalidadeTotal() * 0.10;
+    }
+    public double calcularValorFinal() {
+        return calcularMensalidadeTotal() - calcularDesconto();
+    }
+}
+
+- Impressora.java
+[source,java]
+import java.util.List;
+public class Impressora {
+    public void imprimirMatriculas(List<Matricula> lista) {
+        for (Matricula m : lista) {
+            System.out.println(m.getResumo());
+            System.out.printf("Mensalidade total: R$ %.2f%n", m.calcularMensalidadeTotal());
+            if (m instanceof Fidelizavel) {
+                Fidelizavel f = (Fidelizavel) m;
+                double desconto = f.calcularDesconto();
+                System.out.printf("Desconto: R$ %.2f%n", desconto);
+                System.out.printf("Valor final: R$ %.2f%n", m.calcularMensalidadeTotal() - desconto);
+            }
+            System.out.println();
+        }
+    }
+    public void imprimirEstatisticas(double total, double media, int quantidadePremium) {
+        System.out.printf("Total arrecadado: R$ %.2f%n", total);
+        System.out.printf("Media das mensalidades: R$ %.2f%n", media);
+        System.out.println("Alunos premium: " + quantidadePremium);
+    }
+}
+
+- CargaDados.java
+[source,java]
+import java.util.ArrayList;
+import java.util.List;
+public class CargaDados {
+    public static List<Matricula> criarMatriculas() {
+        Unidade centro = new Unidade("Centro");
+        Unidade norte = new Unidade("Norte");
+        List<Matricula> lista = new ArrayList<>();
+        lista.add(new PlanoBasico("M01", "Pedro", 90, centro));
+        lista.add(new PlanoPremium("M02", "Lucas", 120, norte, 4));
+        lista.add(new PlanoPremium("M03", "Sofia", 120, centro, 2));
+        lista.add(new PlanoBasico("M04", "Ana", 100, norte));
+        return lista;
+    }
+}
+
+- Sistema.java
+[source,java]
+import java.util.List;
+public class Sistema {
+    public static void main(String[] args) {
+        List<Matricula> lista = CargaDados.criarMatriculas();
+        double total = calcularTotalArrecadado(lista);
+        double media = calcularMediaMensalidade(lista);
+        int quantidadePremium = contarPremium(lista);
+        Impressora impressora = new Impressora();
+        impressora.imprimirMatriculas(lista);
+        impressora.imprimirEstatisticas(total, media, quantidadePremium);
+    }
+    public static double calcularTotalArrecadado(List<Matricula> lista) {
+        double soma = 0;
+        for (Matricula m : lista) {
+            soma += m.calcularMensalidadeTotal();
+        }
+        return soma;
+    }
+    public static double calcularMediaMensalidade(List<Matricula> lista) {
+        if (lista.isEmpty()) {
+            return 0;
+        }
+        return calcularTotalArrecadado(lista) / lista.size();
+    }
+    public static int contarPremium(List<Matricula> lista) {
+        int quantidade = 0;
+        for (Matricula m : lista) {
+            if (m instanceof Fidelizavel) {
+                quantidade++;
+            }
+        }
+        return quantidade;
+    }
+}
+
+
+
+
 
 
 
