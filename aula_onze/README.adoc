@@ -11,7 +11,7 @@
 //make slides
 //make ebook
 
-== Atividades Resolvidas
+== Atividades Resolvidas - parte prática
 
 = Exemplo Calculadora
 
